@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +10,7 @@
     <meta name="description" content="El Indirigible — Revista digital">
 
     <style>
+
         * {
             box-sizing: border-box;
             margin: 0;
@@ -20,18 +23,19 @@
             color: #111;
         }
 
-       header {
-    padding: 35px 6%;
-    background: #e6c84f;
-    border-bottom: 1px solid #c5aa32;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+        header {
+            padding: 35px 6%;
+            background: #e6c84f;
+            border-bottom: 1px solid #c5aa32;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
         .logo {
-    width: 190px;
-    height: auto;
-    display: block;
+            width: 190px;
+            height: auto;
+            display: block;
         }
 
         .tagline {
@@ -81,36 +85,39 @@
             letter-spacing: 2px;
         }
 
+        /* CUADRÍCULA DE REVISTAS */
+
         .issues {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 35px;
+            align-items: start;
         }
 
         .issue {
-    background: white;
-    padding-bottom: 25px;
-}
+            background: white;
+            padding-bottom: 25px;
+            min-width: 0;
+        }
 
-.cover {
-    width: 100%;
-    aspect-ratio: 3 / 4;
-    background: #ddd;
-    overflow: hidden;
-    margin-bottom: 22px;
-}
+        .cover {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            background: #ddd;
+            overflow: hidden;
+            margin-bottom: 22px;
+        }
 
-.cover img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-}
+        .cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
 
-.issue-info {
-    padding: 0 20px;
-}
-
+        .issue-info {
+            padding: 0 20px;
+        }
 
         .issue-number {
             font-size: 12px;
@@ -141,17 +148,21 @@
         }
 
         footer {
-    margin-top: 100px;
-    padding: 30px 6%;
-    border-top: 1px solid #d6d6d2;
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center;
-    width: 100%;
-    color: #777;
-    font-size: 13px;
-}
+            margin-top: 100px;
+            padding: 30px 6%;
+            border-top: 1px solid #d6d6d2;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            color: #777;
+            font-size: 13px;
+        }
+
+        /* TABLETAS */
+
         @media (max-width: 800px) {
+
             header {
                 display: block;
             }
@@ -169,12 +180,15 @@
             }
 
             .issues {
-                grid-template-columns: repeat(2, 1fr);
+                grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 20px;
             }
         }
 
+        /* MÓVILES */
+
         @media (max-width: 500px) {
+
             .issues {
                 grid-template-columns: 1fr;
             }
@@ -186,102 +200,144 @@
             footer {
                 display: block;
             }
+
         }
+
     </style>
 </head>
 
 <body>
 
-<header>
-   <img class="logo" src="elindirigiblelogo.png" alt="El Indirigible">
-    <div class="tagline"><b>Revista digital ISSN: 3127-7071</b></div>
-</header>
+    <!-- CABECERA -->
 
-<main>
+    <header>
 
-    <section class="intro">
-        <h1>El Indirigible</h1>
+        <img
+            class="logo"
+            src="elindirigiblelogo.png"
+            alt="El Indirigible"
+        >
 
-        <p>
-            Revista de aventura, ciencia y cultura steampunk
-        </p>
-    </section>
-
-
-    <section>
-
-        <div class="section-title">
-            <h2>Números</h2>
+        <div class="tagline">
+            <b>Revista digital ISSN: 3127-7071</b>
         </div>
 
+    </header>
 
-        <div class="issues">
 
-            <!-- NÚMERO 01 -->
+    <main>
 
-            <article class="issue">
+        <!-- PRESENTACIÓN -->
 
-               <div class="cover">
-    <img
-        src="portada-01.jpg"
-        alt="Portada del número 1 de El Indirigible"
-    >
-</div>
+        <section class="intro">
 
-                <div class="issue-info">
+            <h1>El Indirigible</h1>
 
-                    <div class="issue-number">
-                        Número 01 · Octubre 2026
+            <p>
+                Revista de aventura, ciencia y cultura steampunk
+            </p>
+
+        </section>
+
+
+        <!-- NÚMEROS DE LA REVISTA -->
+
+        <section>
+
+            <div class="section-title">
+
+                <h2>Números</h2>
+
+            </div>
+
+
+            <div class="issues">
+
+                <!-- NÚMERO 01 -->
+
+                <article class="issue">
+
+                    <div class="cover">
+
+                        <img
+                            src="portada-01.jpg"
+                            alt="Portada del número 1 de El Indirigible"
+                        >
+
                     </div>
 
-                    <a
-                        class="read-button"
-                        href="https://www.calameo.com/read/0082839391f75d91fcdf5"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Leer número →
-                    </a>
-<!-- NÚMERO 02 -->
+                    <div class="issue-info">
 
-<article class="issue">
+                        <div class="issue-number">
+                            Número 01 · Octubre 2026
+                        </div>
 
-    <div class="cover">
-        <img
-            src="portada-02.jpg"
-            alt="Portada del número 2 de El Indirigible"
-        >
-    </div>
+                        <a
+                            class="read-button"
+                            href="https://www.calameo.com/read/0082839391f75d91fcdf5"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Leer número →
+                        </a>
 
-    <div class="issue-info">
+                    </div>
 
-        <div class="issue-number">
-            Número 02 · Febrero 2027
-        </div>
+                </article>
 
-        <a
-            class="read-button"
-            href="AQUÍ-EL-ENLACE-DE-CALAMEO"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            Leer número →
-        </a>
 
-    </div>
+                <!-- NÚMERO 02 -->
 
-</article>
+                <article class="issue">
 
-</div>
-</section>
-</main>
+                    <div class="cover">
 
-<footer>
-<span>© 2026 El Indirigible</span>
-    <span>Publicado en Ferrol (A Coruña) España por Appnea Tech</span>
-   
-</footer>
+                        <img
+                            src="portada-02.jpg"
+                            alt="Portada del número 2 de El Indirigible"
+                        >
+
+                    </div>
+
+                    <div class="issue-info">
+
+                        <div class="issue-number">
+                            Número 02 · Febrero 2027
+                        </div>
+
+                        <a
+                            class="read-button"
+                            href="AQUÍ-EL-ENLACE-DE-CALAMEO"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Leer número →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <span>© 2026 El Indirigible</span>
+
+        <span>
+            Publicado en Ferrol (A Coruña) España por Appnea Tech
+        </span>
+
+    </footer>
 
 </body>
-</html>
 
+</html>
